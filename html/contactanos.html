@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contáctanos — Ranas y más</title>
+  <link rel="stylesheet" href="../css/bootstrap.css">
+  <link rel="stylesheet" href="../css/bootstrap.min.css">
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg bg-white border-bottom py-3">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="../index.html">
+        <span class="rounded-circle d-inline-block" style="width:12px; height:12px; background-color: var(--accent-green);"></span>
+        <span style="color: var(--text-main);">RANAS Y MÁS</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navCafe" aria-controls="navCafe" aria-expanded="false" aria-label="Abrir navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navCafe">
+        <ul class="navbar-nav mx-auto gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="../index.html" style="color: var(--text-main);">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="procesos.html" style="color: var(--text-main);">Procesos</a></li>
+          <li class="nav-item"><a class="nav-link" href="productos.html" style="color: var(--text-main);">Productos</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contactanos.html" style="color: var(--text-main);">Contáctanos</a></li>
+        </ul>
+        <a href="contactanos.html" class="btn btn-pastel-green btn-sm px-3 py-2 rounded-2 mt-2 mt-lg-0">Solicitar cotización de ranas</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- BANNER -->
+  <section class="catalog-hero position-relative d-flex align-items-center text-white">
+    <img src="../img/productos-jungla-fondo02.jpg" alt="origenes de habitad de ranas"
+         class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover">
+    <div class="catalog-hero-overlay position-absolute top-0 start-0 w-100 h-100"></div>
+
+    <div class="container position-relative py-5">
+      <div class="row">
+        <div class="col-12 col-lg-8">
+          <span class="badge-pill-pastel mb-3">Contacto</span>
+          <h1 class="display-5 fw-bold lh-1 mb-3">
+            Solicita una cotización para tu próximo vicio.
+          </h1>
+          <p class="mb-0 text-white-50">
+            Respondemos en menos de 0.00212565 segundos, casi tan rápido como la cola de RENIEC.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN PRINCIPAL: FORMULARIO + INFORMACIÓN -->
+  <main id="formulario-cotizacion" class="py-5">
+    <div class="container">
+      <div class="row g-4 align-items-start">
+        <!-- Columna del Formulario -->
+        <div class="col-12 col-lg-7">
+          <div class="card-formulario p-4 p-md-5">
+            <h2 class="h4 fw-bold mb-4">Datos de contacto</h2>
+
+            <div id="alertaFormulario" class="alert alert-success d-none" role="alert">
+              ¡Listo! Tu solicitud de cotización fue registrada correctamente. Te contactaremos en menos de 24 horas hábiles.
+            </div>
+
+            <form id="formCotizacion" class="needs-validation" novalidate>
+              <div class="row g-3">
+                <div class="col-12 col-md-6">
+                  <label for="nombreCompleto" class="form-label-andino">Nombre completo</label>
+                  <input type="text" class="form-control form-control-andino" id="nombreCompleto" name="nombreCompleto" placeholder="Ej. Phillip Oyas" required />
+                </div>
+
+                <div class="col-12 col-md-6">
+                  <label for="empresa" class="form-label-andino">Empresa</label>
+                  <input type="text" class="form-control form-control-andino" id="empresa" name="empresa" placeholder="Nombre de tu empresa" required />
+                </div>
+
+                <div class="col-12 col-md-6">
+                  <label for="correoElectronico" class="form-label-andino">Correo electrónico</label>
+                  <input type="email" class="form-control form-control-andino" id="correoElectronico" name="correoElectronico" placeholder="nombre@empresa.pe" required />
+                </div>
+
+                <div class="col-12 col-md-6">
+                  <label for="telefono" class="form-label-andino">Teléfono</label>
+                  <input type="tel" class="form-control form-control-andino" id="telefono" name="telefono" placeholder="+51 9xx xxx xxx" required />
+                </div>
+
+                <div class="col-12 col-md-6">
+                  <label for="tipoCliente" class="form-label-andino">Tipo de cliente</label>
+                  <input type="text" class="form-control form-control-andino" id="tipoCliente" name="tipoCliente" list="listaTiposCliente" placeholder="Lagartijo / Iguana / Lagarto" required />
+                  <datalist id="listaTiposCliente">
+                    <option value="Lagartijo"></option>
+                    <option value="Iguana"></option>
+                    <option value="Lagarto"></option>
+                  </datalist>
+                </div>
+
+                <div class="col-12 col-md-6">
+                  <label for="volumenMensual" class="form-label-andino">Volumen mensual estimado</label>
+                  <input type="text" class="form-control form-control-andino" id="volumenMensual" name="volumenMensual" placeholder="Ej. 2 cajas de chelas aprox." required />
+                </div>
+
+                <div class="col-12">
+                  <label for="mensaje" class="form-label-andino">Mensaje</label>
+                  <textarea class="form-control form-control-andino" id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos qué anfibio buscas, origen y perfil de Facebook" required></textarea>
+                </div>
+
+                <div class="col-12 pt-2">
+                  <button type="submit" class="btn btn-pastel-green btn-andino px-4 py-2">Enviar solicitud</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Columna Lateral: Ubicación y Mapa -->
+        <div class="col-12 col-lg-5">
+          <div class="info-card-pastel p-4 mb-4">
+            <h2 class="h5 fw-bold mb-3">Visítanos en Marte</h2>
+            <p class="small mb-3">Av. Gerardo Unger 5059, Los Olivos 15311</p>
+            <p class="small mb-1"><a href="tel:+51987654321">+51 987 654 321</a></p>
+            <p class="small mb-3"><a href="mailto:ventas@ranasymas.pe">ventas@ranasymas.pe</a></p>
+            <p class="small mb-0 text-muted">Lun–Vie: 14:00 – 14:01 · Sáb: 8:00 – 8:01</p>
+          </div>
+
+          <div class="map-box-pastel">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3902.9841521166736!2d-77.06327052536716!3d-11.975598288255823!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105ce4a73a749b5%3A0x6d47d4c9d6f27266!2sLas%20Sirenitas!5e0!3m2!1sen!2spe!4v1797474551785!5m2!1sen!2spe" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- PREGUNTAS FRECUENTES -->
+  <section class="py-5">
+    <div class="container py-2">
+      <div class="row mb-4">
+        <div class="col-12">
+          <span class="badge-pill-pastel mb-2">Preguntas Frecuentes</span>
+          <h2 class="fw-bold mb-0">Lo que nuestros clientes preguntan último</h2>
+        </div>
+      </div>
+
+      <div class="row g-3 text-center">
+        <div class="col-12 col-sm-6 col-lg-4">
+          <div class="border rounded-4-custom p-4 h-100">
+            <div class="fw-bold mb-1">¿Cuál es la cantidad mínima de compra?</div>
+            <div class="small" style="color: var(--text-muted);">Nuestras cantidades de venta estandarizadas son de 137 ejemplares mínimo por cliente.</div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4">
+          <div class="border rounded-4-custom p-4 h-100">
+            <div class="fw-bold mb-1">¿Ofrecen muestras antes de comprar?</div>
+            <div class="small" style="color: var(--text-muted);">No.</div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4">
+          <div class="border rounded-4-custom p-4 h-100">
+            <div class="fw-bold mb-1">¿Emiten documentación de exportación?</div>
+            <div class="small" style="color: var(--text-muted);">Certificado vigente de origen en cada uno de nuestros especímenes.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contacto" class="section-dark pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4 pb-4 border-bottom border-secondary border-opacity-25">
+        <div class="col-12 col-sm-6 col-lg-3">
+          <h3 class="h6 fw-bold text-uppercase mb-3"> RANAS Y MÁS</h3>
+          <p class="small text-white-50">Pioneros en la crianza de anfibios, especificamente ranas. Profesionales en el asunto.</p>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <h4 class="h6 fw-bold mb-3">Navegación</h4>
+          <ul class="list-unstyled small text-white-50 d-grid gap-1">
+            <li><a href="../index.html" class="text-reset text-decoration-none">Inicio</a></li>
+            <li><a href="procesos.html" class="text-reset text-decoration-none">Procesos</a></li>
+            <li><a href="productos.html" class="text-reset text-decoration-none">Productos</a></li>
+            <li><a href="contactanos.html" class="text-reset text-decoration-none">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <h4 class="h6 fw-bold mb-3">Contacto</h4>
+          <ul class="list-unstyled small text-white-50 d-grid gap-1">
+            <li>Av. Gerardo Unger 5059, Los Olivos 15311</li>
+            <li>+51 987 654 321</li>
+            <li>ventas@ranasymas.pe</li>
+          </ul>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-3">
+          <h4 class="h6 fw-bold mb-3">Horario</h4>
+          <ul class="list-unstyled small text-white-50 d-grid gap-1">
+            <li>Lun–Vie: 14:00 – 14:01</li>
+            <li>Sáb: 8:00 – 8:01</li>
+          </ul>
+        </div>
+      </div>
+      <div class="pt-3 small text-white-50">
+        © 2026 Ranas y más. Todos los derechos reservados.
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/bootstrap.bundle.js"></script>
+</body>
+</html>
